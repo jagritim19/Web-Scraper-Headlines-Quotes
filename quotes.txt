@@ -1,0 +1,1 @@
+Run `python scraper.py` to generate the scraped quotes in this file.

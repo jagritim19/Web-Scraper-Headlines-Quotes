@@ -1,0 +1,2 @@
+Problem fixed:
+The scraper may fail if a request does not complete or if a quote card is missing an expected HTML element. I added a 10-second timeout, raise_for_status() handling, and None checks before extracting text. I also added a one-second delay between page requests to make scraping polite.
